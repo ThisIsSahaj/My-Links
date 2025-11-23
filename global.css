@@ -1,0 +1,9 @@
+ body {
+     font-family: 'Poppins', sans-serif;
+     background-color: #f3f4f6;
+ }
+
+ ::-webkit-scrollbar {
+     width: 0px;
+     background: transparent;
+ }
