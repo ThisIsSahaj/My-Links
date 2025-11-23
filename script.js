@@ -36,7 +36,7 @@ const helpLinks = [
         title: "The Cyborgs",
         subtitle: "Know more about my community",
         url: "https://bento.me/thecyborgs",
-        iconImg: "/images/theCyborgsLogo.png",
+        iconImg: "images/theCyborgsLogo.png",
     },
 ];
 
